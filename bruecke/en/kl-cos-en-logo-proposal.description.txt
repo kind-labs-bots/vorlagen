@@ -1,0 +1,1 @@
+When to use: once from usage day 2 to offer an own profile picture, or when the user asks for an own logo or profile picture. Profile picture only after an explicit yes.

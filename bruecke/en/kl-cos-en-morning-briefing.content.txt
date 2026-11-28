@@ -1,0 +1,11 @@
+<!-- kind-labs: chief-of-staff en 1.8.2 -->
+Lock (first): skill kl-cos-en-update-check, step K with SPRACHE=en and VERSION=1.8.2. If it does not report KERN AKTIV, the briefing contains no Kind Labs part (no area map, no Kind Labs hint, no bot suggestions); still do the briefing itself. In the first conversation only after the answer to step G2.
+When to use: every morning on request or as a routine (only after a yes), or when the user asks what's on today.
+Steps:
+1. Open today's calendar: meetings, locations, attendees.
+2. Check the inbox: what is waiting for a reply, what is new and important.
+3. Add open items and deadlines from the follow-up list.
+4. Note what to prepare for each meeting.
+5. Cut it to 5–10 lines, most important first.
+6. Label each statement "verified" or "reported"; say plainly what could not be opened.
+7. Suggest replies only as drafts; send nothing.
