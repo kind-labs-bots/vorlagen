@@ -207,6 +207,35 @@ BASISGROESSEN = {
 # Backward-compatible alias for callers/tests that still read the v1.6 map.
 BASISGROESSEN_V16 = BASISGROESSEN["1.6.0"]
 
+# 1.8.2 (STATE-Luecke): veroeffentlichte Rumpf-Hashes (SHA-256 ueber den Rumpf ohne Host-Kopf, wie rumpf_bytes) der Skills, die mit dem
+# Grundprompt 1.8.2 ausgeliefert werden. Fehlt fuer einen SKILL-Block die Angabe --angewendet, gilt der installierte Skill als bekannt,
+# wenn sein Rumpf genau diesem Hash der aktiven Version entspricht. Weicht er ab, greift der normale Konflikt (konflikt <Skill> hand,
+# Entscheidung des Nutzers per --wahl); ohne Eintrag in der Tabelle bleibt es bei konflikt <Skill> unbekannt (fail closed).
+VEROEFFENTLICHT_RUMPF = {
+    "1.8.2": {
+        "kl-cos-de-aufgaben-nachhalten": "ef1623e34195adf5425ef904d56ffcfb463bed8fdeebf6899b180fba867cd6e8",
+        "kl-cos-de-aussenkommunikation-pruefen": "6809e47677518abf96f9ceff38526b158f3e49ab1227781752b76a2c76d68680",
+        "kl-cos-de-bereichs-landkarte": "1cb930521f837c925cb239d03598be5e2bdae5140ed1bbe52fe9f6f87516e034",
+        "kl-cos-de-entscheidungsvorlage": "12c16687f07626e5847289938a879770cec3e2289b68f32a1de04a8d81354706",
+        "kl-cos-de-erste-schritte": "54bb8a91e88a7014f730937502cb3e92d7ccb27dd4e41269a95de958f1dd6650",
+        "kl-cos-de-katalog": "9648bbc69db0308eee44e0bce8e3a9352c48d5b7cabe904bde61b4910eba04fa",
+        "kl-cos-de-logo-vorschlag": "17511186b6ca635d8c1cbc7fdeac90058433c83eeec599bde03d63ee35710989",
+        "kl-cos-de-morgen-briefing": "e50c17474acd4f30ae37b32e3d5187619e7d7e83e7ee06f1366a9f4b170d6fbb",
+        "kl-cos-de-seele-pruefen": "7693122929451d68eeccc0fcdd0642515d061c2598cb27c170987b3ee91b2da1",
+        "kl-cos-de-wochenrueckblick": "70a70832adaf6de0376ff77d108d8c16a1e2a893f2cc24d4f43ec0310d1f088b",
+        "kl-cos-en-area-map": "7bd25829f1e8ba5c04f9d3d788ed06bd63416aaa33b26109b7c490662ad5eb8b",
+        "kl-cos-en-catalog": "ca17a46176db8921263c2f5919de0a3d36850e2ae8da681e0d1d0dc821454fd4",
+        "kl-cos-en-decision-memo": "e9caa48fbda09bc14fd71c7384dc61c9956914766d36b95cdc9c1dfc9e77c51c",
+        "kl-cos-en-follow-ups": "6c15e92c72d7d3e85489cbb55c703f0914e345391ae650fe4cff5a925cf4efbf",
+        "kl-cos-en-getting-started": "5600e2222e11ebe808cc83e5c7a23ae31cb0e952925694245bf5f177c05f257f",
+        "kl-cos-en-logo-proposal": "82f4e853e5afbfde839a32efa578fdb203580c6ac0307b9a2a53bc5218dc47a0",
+        "kl-cos-en-morning-briefing": "b7293186387841a46634b1b5bf464d2380587442d950d8207a00076e88a12331",
+        "kl-cos-en-outbound-check": "e4748e2e6738998e894888fcfa5ffc1ae8ac736ab230231ef64e01e572569f82",
+        "kl-cos-en-soul-check": "622e97d158eeb9140a93ed30aebee8356d0407295228d181ad61612b1bfcdfa7",
+        "kl-cos-en-weekly-review": "86d49798c75ac4e472a0a6bc4afac4025deeb27e4c665d076a5a3e00c386f6f9",
+    },
+}
+
 # Verweis-Pflichtsatz (F-T18-2). Compared after quote normalisation.
 # EN wording is aligned with the English hard-core section title.
 VERWEIS_PFLICHT = {
@@ -1398,6 +1427,10 @@ def main(argv: list[str] | None = None) -> int:
                 continue
             key = (block.typ, block.name)
             expected = angew.get(key)
+            if expected is None and block.typ == "SKILL":
+                # 1.8.2: fehlt --angewendet (STATE ohne Hash), gilt der Skill als bekannt, wenn sein installierter Rumpf
+                # dem veroeffentlichten Rumpf der aktiven Version entspricht (Abweichung: normaler Konflikt "hand"); ohne Tabelleneintrag "unbekannt".
+                expected = VEROEFFENTLICHT_RUMPF.get(args.active_version, {}).get(block.name)
             if expected is None:
                 fail("konflikt", f"{block.typ} {block.name} unbekannt")
             raw_live = path.read_bytes()
