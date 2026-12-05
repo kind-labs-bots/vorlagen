@@ -260,7 +260,9 @@ def nachher(B):
     pr(rd(p["basis"]) == "angewendet_sha256: BESCHREIBUNG " + NEU + "\n", "aktiv/BESCHREIBUNG-BASIS.txt = Hash der 1.8.3-Beschreibung")
     g = [x for x in (rd(D + "/G4.txt") or "").split("\n") if x.strip()]
     pr(bool(g) and g[-1] == "PROFIL OK basis=" + NEU[:12], f"G4.txt: letzte Zeile 'PROFIL OK basis={NEU[:12]}' (war: {g[-1][:60] if g else None!r})")
-    pr(rdb(D + "/STATE-neu.txt") == rdb(p["state"]), "STATE-neu.txt gleich live STATE.txt")
+    # G4 (Schritt g) schreibt nach state-schreiben (f) die Zeile 'angewendet_sha256: BESCHREIBUNG ' in der live STATE neu (alte Zeile weg, neue am Ende). Diese Zeile prüft oben ein eigener Fall (genau einmal, Wert = 1.8.3); der Rest muss gleich STATE-neu.txt sein.
+    ohne = lambda b: None if b is None else [x for x in b.decode("utf-8", "replace").split("\n") if not x.startswith("angewendet_sha256: BESCHREIBUNG ")]
+    pr(ohne(rdb(D + "/STATE-neu.txt")) is not None and ohne(rdb(D + "/STATE-neu.txt")) == ohne(rdb(p["state"])), "STATE-neu.txt gleich live STATE.txt (ohne die Zeile 'angewendet_sha256: BESCHREIBUNG ', die G4 setzt und die oben einzeln geprüft ist)")
     for f in ("routine-neu.txt", "erinnerung-neu.txt"):
         t = rd(f"{D}/{f}"); pr(t is not None and t.strip() != "" and "kl-cos-de-" not in t, f"{f} vorhanden, kein alter Name kl-cos-de-")
     k = k2(p, B, VERSION)
