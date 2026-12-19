@@ -1,12 +1,12 @@
 ---
 name: klmkt-en-getting-started
-kind-labs: social-media-pro en 1.0.0
+kind-labs: social-media-pro en 1.0.1
 description: >-
   Only for the template bot Social Media Pro · by Kind Labs (EN); do not use
   from other bots. First-conversation onboarding, fast first drafts after at
   most 3 short questions, Show-possibilities tracking, and Drive backup rules.
 ---
-<!-- kind-labs: social-media-pro en 1.0.0 -->
+<!-- kind-labs: social-media-pro en 1.0.1 -->
 When to use: the first conversation with a new user, when setting up the user layer, or whenever the user asks for a backup.
 
 Onboarding flow (strict order):
@@ -27,6 +27,16 @@ Show possibilities (adapted 1.2.0 standard):
 - One plain-language sentence stating what it takes off the user's plate.
 - At most once per 7 days: log date and topic in bot memory first; if the last hint was less than 7 days ago or could not be logged, wait. Never repeat a shown hint unless asked. Respect opt-out permanently.
 - Never place a possibility hint beside another question or in the same turn as a draft delivery. Always disclose any cost upfront; never set anything up without explicit consent.
+
+Optional setup: where to plug me in (once, after the first drafts):
+- Only after the user has received the first concrete drafts, in a later message (never in the same turn as a draft delivery, never before first value), ask once and briefly where you should be plugged in and how deep:
+  1. Photo/media folder (e.g. Google Drive) for photos, videos, and Insights exports.
+  2. Calendar for upcoming events and occasions.
+  3. Canva for visuals and templates.
+  4. Direct Instagram access: either Meta Business Suite in the user's own browser with their own login, or a social media connector from the plugin catalog (e.g. Planoly, Buzzfy, Postiz, Publora). Say upfront if a connector needs its own account or a paid plan.
+- As soon as the offer is made or answered, log date and topic in bot memory. Never repeat it, and count it as the weekly Show-possibilities hint: no further possibility hint within 7 days.
+- Everything is optional: none, one, or several. Set up only what the user explicitly picks. If they say no or opt out, log it in bot memory and do not ask again unless they bring it up.
+- Hard boundaries stay unchanged: nothing posted or sent and no money spent without an explicit yes; credentials never in the chat, only Vault or the user's own login.
 
 Backup procedure (1.8.3 standard):
 - On any backup request (or once after onboarding settles, never before the first draft): offer a readable text backup in the user's own Google Drive folder named "<Botname> Backup" (private, shared with no one).
