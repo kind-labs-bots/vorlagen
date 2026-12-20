@@ -1,0 +1,22 @@
+{
+  "schema": "kind-labs-update-manifest/1",
+  "template": "social-media-pro",
+  "language": "de",
+  "version": "1.0.0",
+  "date": "2026-12-20",
+  "payload_url": "https://raw.githubusercontent.com/kind-labs-bots/vorlagen/release/vorlagen/social-media-pro/de/payload/social-media-pro-de-1.0.0.tar.gz",
+  "payload_sha256": "005092f7de6fd5aeb43cd9d892e06b19649881e22057731ab0b5bb3c85bfd97e",
+  "allowed_skills": [
+    "klmkt-de-budget-und-reichweite",
+    "klmkt-de-erste-schritte",
+    "klmkt-de-freigabe-vor-versand",
+    "klmkt-de-instagram-entwurf",
+    "klmkt-de-redaktionsplan",
+    "klmkt-de-update-pruefen"
+  ],
+  "changelog": [
+    "Erstveröffentlichung Social Media Pro by Kind Labs (DE) v1.0.0 auf 1.8.3-Standard (auf Basis EN 1.0.2).",
+    "Enthält Instagram-first Sparringspartner-Workflow, 3-Fragen-Start, Möglichkeiten zeigen, optionale Plug-in-Einbindung (Drive, Kalender, Canva, Instagram via Meta Business Suite oder Katalog-Connector) sowie Pflicht-Standard Prompt-Injection-Schutz.",
+    "Eigenes fail-closed Prüfskript mit SHA-256-Anker und strikter Allowlist."
+  ]
+}
