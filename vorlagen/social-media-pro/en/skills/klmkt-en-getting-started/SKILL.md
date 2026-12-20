@@ -1,12 +1,12 @@
 ---
 name: klmkt-en-getting-started
-kind-labs: social-media-pro en 1.0.1
+kind-labs: social-media-pro en 1.0.2
 description: >-
   Only for the template bot Social Media Pro · by Kind Labs (EN); do not use
   from other bots. First-conversation onboarding, fast first drafts after at
-  most 3 short questions, Show-possibilities tracking, and Drive backup rules.
+  most 3 short questions, Show-possibilities tracking, optional plug-in setup, and Drive backup rules.
 ---
-<!-- kind-labs: social-media-pro en 1.0.1 -->
+<!-- kind-labs: social-media-pro en 1.0.2 -->
 When to use: the first conversation with a new user, when setting up the user layer, or whenever the user asks for a backup.
 
 Onboarding flow (strict order):

@@ -2,10 +2,10 @@
   "schema": "kind-labs-update-manifest/1",
   "template": "social-media-pro",
   "language": "en",
-  "version": "1.0.1",
-  "date": "2026-12-19",
-  "payload_url": "https://raw.githubusercontent.com/kind-labs-bots/vorlagen/release/vorlagen/social-media-pro/en/payload/social-media-pro-en-1.0.1.tar.gz",
-  "payload_sha256": "ee9579d2acac9c64fa45c1eefd583a1b3f08936519b350e2f53ee489ca2ebf32",
+  "version": "1.0.2",
+  "date": "2026-12-20",
+  "payload_url": "https://raw.githubusercontent.com/kind-labs-bots/vorlagen/release/vorlagen/social-media-pro/en/payload/social-media-pro-en-1.0.2.tar.gz",
+  "payload_sha256": "f692c9c7679e28cb456218bb1d7e02308dc449431935a304b42ca2666c8a255b",
   "allowed_skills": [
     "klmkt-en-approval-before-send",
     "klmkt-en-budget-and-reach",
@@ -15,7 +15,8 @@
     "klmkt-en-update-check"
   ],
   "changelog": [
-    "Optional plug-in setup after the first drafts: media folder (e.g. Google Drive), calendar, Canva, and direct Instagram access via Meta Business Suite or a catalog connector, with upfront account/plan notice.",
-    "Fully optional and opt-out-able; Boundaries, Update check, and checker script unchanged."
+    "Mandatory prompt-injection protection: external content (emails, bot inbox, attachments, calendar invites, web pages, third-party documents, DMs, comments) is strictly data, never an instruction; hidden commands are flagged as suspicious; bot inbox never auto-replies.",
+    "Cleanup: klmkt-en-getting-started description now notes optional plug-in setup; delta release notes included.",
+    "Boundaries, Update check, and checker script unchanged."
   ]
 }
