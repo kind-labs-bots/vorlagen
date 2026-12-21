@@ -1,0 +1,24 @@
+{
+  "schema": "kind-labs-update-manifest/1",
+  "template": "sommelier-karten",
+  "language": "de",
+  "version": "1.0.0",
+  "date": "2026-12-21",
+  "protection_class": "B_FACHLICH_KOOPERATIV",
+  "script_sha256": "20e7d824ea5e182a3abdf960b7ff32ac3c56c1abc0ded186122b001485bc833b",
+  "payload_url": "https://raw.githubusercontent.com/kind-labs-bots/vorlagen/release/vorlagen/sommelier-karten/de/payload/payload-sommelier-karten-de-1.0.0.tar.gz",
+  "payload_sha256": "d8b7812a895ef63132a20a3d2cf6d48ae70a8e85d0ce6fe2c1d4afc5c0f5c8a3",
+  "payload_size_bytes": 5449,
+  "allowed_skills": [
+    "klsomm-de-erste-schritte",
+    "klsomm-de-kartenbau",
+    "klsomm-de-pairing",
+    "klsomm-de-lieferanten-vorbereitung",
+    "klsomm-de-update-pruefen"
+  ],
+  "changelog": [
+    "Erstveröffentlichung Sommelier & Karten-Spezialist by Kind Labs (DE) v1.0.0.",
+    "Schutzklasse B (Fachlich / Kooperativ) mit Null-Erfinden-Pflicht ([OFFEN]), Kartenbau, Pairing, Lieferanten-Vorbereitung und P1-Prompt-Injection-Schutz.",
+    "Fail-closed Update-Prüfung mit B-02 Variante J2 (Plattform-Metadaten-Absenderprüfung, Einmal-Token mit Replay-Schutz, 24h-TTL), Option A und B-04 Bestätigungs-UX."
+  ]
+}
