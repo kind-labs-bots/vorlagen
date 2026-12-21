@@ -1,0 +1,23 @@
+{
+  "schema": "kind-labs-update-manifest/1",
+  "template": "team-coach",
+  "language": "de",
+  "version": "1.0.0",
+  "date": "2026-12-21",
+  "protection_class": "A_VERTRAULICH_PRIVAT",
+  "script_sha256": "3f61b14eb69cafeac53131bd15ab44804f3607ecb8fc8dbc2d154e428fe425e1",
+  "payload_url": "https://raw.githubusercontent.com/kind-labs-bots/vorlagen/release/vorlagen/team-coach/de/payload/payload-team-coach-de-1.0.0.tar.gz",
+  "payload_sha256": "e48fb12299432ce77a269a5ab30aa472a4c801ff209acab8a68428bb2d7db613",
+  "payload_size_bytes": 5830,
+  "allowed_skills": [
+    "klcoach-de-erste-schritte",
+    "klcoach-de-gespraechsleitfaden",
+    "klcoach-de-konfliktcheck",
+    "klcoach-de-update-pruefen"
+  ],
+  "changelog": [
+    "Erstveröffentlichung Team- & Führungs-Coach by Kind Labs (DE) v1.0.0.",
+    "Schutzklasse A (Vertraulich / Privat) mit zwingender aktiver Vertraulichkeits-Mitteilung im Erstgespräch und bei sensiblen Themen sowie strikter 0-Inhalts-Bytes-Grenze zum Chief of Staff.",
+    "Fail-closed Update-Prüfung mit B-02 Variante J2 (Plattform-Metadaten-Absenderprüfung, Einmal-Token mit Replay-Schutz, 24h-TTL), Option A und B-04 Bestätigungs-UX."
+  ]
+}
