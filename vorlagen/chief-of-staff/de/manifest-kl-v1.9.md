@@ -1,15 +1,16 @@
 KIND-LABS-UPDATE-MANIFEST/1
 vorlage: chief-of-staff
 sprache: de
-version: 1.9.0
-folgt_auf: 1.8.1, 1.8.2, 1.8.3, 1.8.4, 1.8.5
-datum: 2026-12-21
-payload_url: https://raw.githubusercontent.com/kind-labs-bots/vorlagen/release/vorlagen/chief-of-staff/de/payload-v1.9.0.md
-payload_sha256: 9146dd8ef54b4fcf5c31eacc0cc332fd2869111d42e85cb4ecf05f9ea913d903
+version: 1.9.1
+folgt_auf: 1.8.3, 1.8.5
+datum: 2026-12-28
+payload_url: https://raw.githubusercontent.com/kind-labs-bots/vorlagen/release/vorlagen/chief-of-staff/de/payload-v1.9.1.md
+payload_sha256: 1206116ff85763c0ef24a9a7d6600090a53866f16b8544bebc61610d17d3e61a
 ---
 changelog:
-- Multi-Bot-Update-Orchestrierung (B-02, Option 1 Lean-Pull, Entscheidung J2 + Option A): Chief of Staff koordiniert den zentralen Wochen-Takt per schreibgeschütztem Weckruf an Sub-Bots im Organigramm und ermöglicht ein gebundenes Sammel-Ja direkt im CoS-Chat (mit Plattform-Metadaten-Absenderprüfung, Einmal-correlation_id, 24h-TTL und strikter Inhaltsfreiheit für Schutzklasse A).
-- Praxisgerechte Update-UX (B-04): aktiver Bestätigungshinweis und eindeutiges sinngemäßes Nutzer-Ja bei unverändert strenger Fail-Closed-Negativliste.
-- Organigramm und Kommunikationswege (Schutzklassen A/B, additiver Nachtrag) als dritter Sperrblock neben Grenzen und Updates von Kind Labs im Grundprompt 1.9.0 verankert.
-- Prompt-Injection-Schutz (P1) in Arbeitsweise 1:1 aus 1.8.5 unverändert; Prüfskript-Anker 82cdccfd090a unverändert; 0 SKILL-Blöcke im Payload (0 Duplikat-Skills für alle Stände ab 1.8.1).
+- Gemeinsames Update 1.9.1 für Chief of Staff DE: Grundprompt, Update-Prüfung und Prüfung der Persönlichen Note werden gemeinsam aktualisiert.
+- Die Update-Prüfung übergibt die gespeicherten Vergleichswerte wieder korrekt, damit ein späteres Update nicht mehr mit einem Konflikt abbricht.
+- Der Kern-Check erkennt den Stand 1.9.1. Die Prüfung der Persönlichen Note funktioniert wieder mit diesem Stand.
+- Rückfragen bei von Hand geänderten Abschnitten, fehlendes Prüfskript und der Zeitpunkt der letzten Prüfung sind wieder geregelt.
+- Der Abschnitt Arbeitsweise bleibt inhaltlich wie in 1.9.0. Es kommen keine neuen Skills dazu.
 Blöcke: Arbeitsweise

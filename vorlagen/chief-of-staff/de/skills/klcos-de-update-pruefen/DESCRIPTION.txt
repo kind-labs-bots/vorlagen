@@ -1,0 +1,1 @@
+Nur für Chief of Staff · by Kind Labs (DE) ab 1.9.1. Prüft Kind-Labs-Vorlagen-Updates fail-closed gegen Manifest, Payload und Prüfskript-Anker 82cdccfd090a, führt den Kern-Check (Schritt K) aus, steuert die gebundene Bestätigung und koordiniert Sub-Bot-Updates im Organigramm. Gilt auch für eingehende KIND-LABS-UPDATE-CHECK-REPORT/1 und KIND-LABS-UPDATE-APPLY-REPORT/1.
