@@ -1,0 +1,23 @@
+{
+  "schema": "kind-labs-update-manifest/1",
+  "template": "team-coach",
+  "language": "de",
+  "version": "1.0.1",
+  "date": "2026-12-28",
+  "protection_class": "A_VERTRAULICH_PRIVAT",
+  "script_sha256": "7b69c1929abf64d698ec0b6f8ad8086ad506eb0ff7797ca9e58974f5b70aacaf",
+  "payload_url": "https://raw.githubusercontent.com/kind-labs-bots/vorlagen/release/vorlagen/team-coach/de/payload/payload-team-coach-de-1.0.1.tar.gz",
+  "payload_sha256": "707b9467ef46f8faba6387b410f33f68f25d3fdaa25a2075dde056bc405321e9",
+  "payload_size_bytes": 19926,
+  "allowed_skills": [
+    "klcoach2-de-erste-schritte",
+    "klcoach2-de-gespraechsleitfaden",
+    "klcoach2-de-konfliktcheck",
+    "klcoach2-de-update-pruefen"
+  ],
+  "changelog": [
+    "Neues Erstgespräch: Du kannst die vollständigen Grundregeln direkt beim Start per Ja übernehmen.",
+    "Namensvorschläge nach den Startfragen, damit du deinem Coach auf Wunsch einen eigenen Namen geben kannst.",
+    "Zuverlässige Update-Prüfung direkt ab dem ersten Start, wahlweise eigenständig oder gemeinsam mit deinem Chief of Staff."
+  ]
+}
