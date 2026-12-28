@@ -1,0 +1,24 @@
+{
+  "schema": "kind-labs-update-manifest/1",
+  "template": "sommelier-karten",
+  "language": "de",
+  "version": "1.0.1",
+  "date": "2026-12-28",
+  "protection_class": "B_FACHLICH_KOOPERATIV",
+  "script_sha256": "505a703de3f3b23ff32d39c4b7f2dd5fd64e20494ccaf777b23fa9c79e933e1c",
+  "payload_url": "https://raw.githubusercontent.com/kind-labs-bots/vorlagen/release/vorlagen/sommelier-karten/de/payload/payload-sommelier-karten-de-1.0.1.tar.gz",
+  "payload_sha256": "8f20ac5d1d2538334e3e0b0d6d52460f2f63b2461acc37569ca4739ccfcdef35",
+  "payload_size_bytes": 19526,
+  "allowed_skills": [
+    "klsomm2-de-erste-schritte",
+    "klsomm2-de-kartenbau",
+    "klsomm2-de-lieferanten-vorbereitung",
+    "klsomm2-de-pairing",
+    "klsomm2-de-update-pruefen"
+  ],
+  "changelog": [
+    "Neues Erstgespräch: Du kannst die vollständigen Grundregeln direkt beim Start per Ja übernehmen.",
+    "Namensvorschläge nach den Startfragen, damit du deinem Sommelier auf Wunsch einen eigenen Namen geben kannst.",
+    "Zuverlässige Update-Prüfung direkt ab dem ersten Start, wahlweise eigenständig oder gemeinsam mit deinem Chief of Staff."
+  ]
+}
